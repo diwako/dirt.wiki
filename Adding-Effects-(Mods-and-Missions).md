@@ -32,4 +32,6 @@ This function receives 2 params: `_unit` and `_curValue`
 
 The condition is used to check if an effect should get updated or not. It can be either a valid SQF expression or a name of a function which exists in the `missionNamespace`.
 
+If the value is left empty, it will default to the expression `true`.
+
 The unit is given into the expression/function as variable named `_this`.
