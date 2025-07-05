@@ -24,8 +24,8 @@ The `function` variable in the config references the name of a function that exi
 
 **The function must return a number!** 1 for no effect, and 0 for full effect. This is based on `ctrlSetFade` in case you are wondering why.
 
-This function receives 2 params: `_unit` and `_curValue`
-`_unit` is the object that is currently being checked
+This function receives 2 params: `_unit` and `_curValue` \
+`_unit` is the object that is currently being checked \
 `_curValue` is a number value between 0 and 1. The current value of the effect.
 
 ## Condition
