@@ -14,6 +14,7 @@ class dirt_textures_man {
         function = "prefix_fnc_myCoolFunction"; // function name, whis is called to increase or decrease the effect
         condition = "_this isKindOf 'CAManBase'"; // expression or function name, returns boolean if should be applied
         affectBackpack = 1; // should the effect be on the backpack as well?
+        conditionRefresh = 60; // time in seconds when the condition should be checked. Higher values for condition that change rarely, lower for conditions that change more often
     };
 };
 ```
